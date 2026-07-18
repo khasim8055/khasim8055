@@ -1,18 +1,4 @@
-<!--
-  ============================================================
-   GITHUB PROFILE README
-  ------------------------------------------------------------
-  This file shows on the profile page (github.com/khasim8055)
-  ONLY if it lives in a special repo named exactly after the
-  username:
 
-      Repo name:  khasim8055   (must match the username)
-      File name:  README.md    (at the root of that repo)
-
-  Everywhere you see  👉 EDIT  is a spot to add your own info.
-  Delete these <!-- comment --> notes once you're done.
-  ============================================================
--->
 
 <h1 align="center">Hi, I'm Khasim Bin Saleh 👋</h1>
 
