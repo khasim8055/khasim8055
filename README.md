@@ -4,7 +4,7 @@
 
 <!-- 👉 EDIT: your one-line tagline. Make it sound like you. -->
 <p align="center">
-  AI Engineer · LLM / RAG systems · Machine learning in production
+  AI / ML Engineer · LLM / RAG systems · Machine learning in production
 </p>
 
 <p align="center">
@@ -26,7 +26,6 @@
 - 🐍 2 years of Python building **ML and LLM / RAG systems** end to end
 - 🔎 I ship data pipelines, feature engineering, model evaluation, and Dockerized deployment
 - 🏥 Built a **GDPR-compliant clinical documentation system** for the DACH market
-- 🤖 Now working on **agent-based LLM apps** and deep learning models in PyTorch
 - 🌍 Based in Berlin, Germany
 - 💬 Ask me about: RAG, retrieval evaluation, PyTorch, Docker, responsible AI
 
@@ -82,23 +81,9 @@
 
 ## 🌱 Currently
 
-<!-- 👉 EDIT: what you're working on / learning right now. -->
 
-- 🔬 Building agent-based LLM applications and deep learning models in PyTorch
-- 📚 Learning: 👉 EDIT (e.g. a framework, a paper, a tool)
+- 📚 Learning: 👉 CNN, AI
 - 🗣️ German: A2 and climbing
 
 ---
 
-## 📫 Reach Me
-
-<!-- 👉 EDIT: keep only what you want public. (Phone numbers are best left off.) -->
-
-- ✉️ khasimsaleh07@gmail.com
-- 💼 [LinkedIn](https://linkedin.com/in/khasim-bin-saleh)
-- 🐙 [github.com/khasim8055](https://github.com/khasim8055)
-
-<!--
-  Optional flourish, uncomment to add a profile-view counter:
-  ![Profile views](https://komarev.com/ghpvc/?username=khasim8055&color=blue)
--->
