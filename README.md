@@ -37,7 +37,7 @@
 -->
 
 - 🎓 M.Sc. Computer Science (Big Data & AI) @ SRH University of Applied Sciences (Germany)
-- 🐍 5 years of Python building **ML and LLM / RAG systems** end to end
+- 🐍 2 years of Python building **ML and LLM / RAG systems** end to end
 - 🔎 I ship data pipelines, feature engineering, model evaluation, and Dockerized deployment
 - 🏥 Built a **GDPR-compliant clinical documentation system** for the DACH market
 - 🤖 Now working on **agent-based LLM apps** and deep learning models in PyTorch
