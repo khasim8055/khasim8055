@@ -1,89 +1,72 @@
+# Khasim Bin Saleh
 
+AI and ML engineer | Agentic AI | LLM and RAG systems | Computer vision for robots
+M.Sc. Computer Science (Big Data and AI), SRH Berlin
 
-<h1 align="center">Hi, I'm Khasim Bin Saleh 👋</h1>
+I build AI systems end to end: data pipelines, retrieval, LLM agents, and the perception a robot needs to recognise the person it lives with. Most of my work sits where AI has to be trustworthy, in clinical documentation, health data, and robots around people.
 
-<!-- 👉 EDIT: your one-line tagline. Make it sound like you. -->
-<p align="center">
-  AI / ML Engineer · LLM / RAG systems · Machine learning in production
-</p>
+[Portfolio](https://khasimsaleh.com) | [LinkedIn](https://linkedin.com/in/khasim-bin-saleh)
 
-<p align="center">
-  <a href="mailto:khasimsaleh07@gmail.com">✉️ Email</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/khasim-bin-saleh">in LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://github.com/khasim8055">🐙 GitHub</a>
-</p>
+## About
 
----
+- M.Sc. Computer Science (Big Data and AI), SRH Berlin University of Applied Sciences, 2025 to 2027
+- B.Tech Computer Science and Engineering, Lovely Professional University, India, 2020 to 2024, IoT specialisation
+- Research Assistant at SRH Berlin (June to October 2026), research on agentic AI in enterprise settings
+- Machine Learning Intern at Coschool, Hyderabad (2023), where I helped ship an AI tutor to 1,000+ beta users and built its RAG pipelines
+- Researcher at Barycenter Lab, a self-funded physical AI lab in Berlin, working on the AI side of our first robot, Kiko
+- Co-inventor on Indian patent application 202311073080, an IoT pet food dispenser (filed 2023)
+- Research interest: making LLM agents reliable enough to trust, especially in healthcare
+- Based in Berlin. Open to junior and working student roles in ML, applied AI and healthcare AI
 
-## 🧑‍💻 About Me
+## Research
 
-<!--
-  👉 EDIT: THIS IS YOUR MAIN "ABOUT ME" BLOCK.
-  Keep the lines you like, change the rest. Write it in your own voice.
--->
+**Master's thesis (starting October 2026)**
+*Agentic Privacy Auditing of Synthetic Health Data: Evaluating LLM Audit Agents against Attack-Based Re-identification Metrics*
 
-- 🎓 M.Sc. Computer Science (Big Data & AI) @ SRH University of Applied Sciences (Germany)
-- 🐍 2 years of Python building **ML and LLM / RAG systems** end to end
-- 🔎 I ship data pipelines, feature engineering, model evaluation, and Dockerized deployment
-- 🏥 Built a **GDPR-compliant clinical documentation system** for the DACH market
-- 🌍 Based in Berlin, Germany
-- 💬 Ask me about: RAG, retrieval evaluation, PyTorch, Docker, responsible AI
+Synthetic health data is one of the few ways to share medical data under GDPR, but it is only useful if it is actually safe. My thesis asks how far an LLM audit agent can find re-identification risks that standard attack-based privacy metrics score as low risk, and where in its reasoning the agent fails. The method is domain neutral, with healthcare as the test case. Code and results will be open source.
 
-<!--
-  👉 EDIT: add 1 or 2 sentences here that aren't on your CV.
-  e.g. what you're curious about, what you want to build, a fun fact.
--->
+**Agentic AI in the enterprise (Research Assistant, SRH Berlin)**
+Compared recent industry surveys on enterprise agent adoption and worked out why their figures disagree so widely (different definitions of "agent", different respondents, vendor sponsorship). Reviewed the five core agent design patterns (reflection, tool use, ReAct, planning, multi-agent) from the original papers and mapped them to systems running in finance and healthcare. The open question I took away, whether human review of AI drafted clinical notes is a real safeguard or a formality, fed into my thesis direction. Also prepared teaching material on convolutional neural networks with a Keras walkthrough.
 
----
+## Robotics
 
-## 🚀 Featured Projects
+**Kiko | Barycenter Lab | build in progress**
+A companion robot that recognises its owner, follows them and helps them film content, built by a small team. I work on the AI features in Python.
 
-<!--
-  👉 EDIT: swap in your best repo links and descriptions.
-  Format:  **[Repo name](link)**: one line on what it does + result.
--->
+- Owner recognition, built in stages: person tracking (YOLO + ByteTrack), face detection and recognition (OpenCV YuNet + SFace), and body re-identification (OSNet) so Kiko knows its owner from any angle, not only face on
+- Next: testing the robot in simulation (Gazebo, MuJoCo)
+- Code is private while the build is in progress
 
-- **NeuraCare (AI Medical Documentation)**: offline, privacy-first system that writes GDPR-compliant Arztbriefe in under 30 seconds. Fernet-encrypted storage, role-based access, Article 30 audit logging.
-- **Retrieval-Augmented Generation (RAG) Pipeline**: question-answering system from scratch with sentence-aware chunking, TF-IDF, and cosine search. Reached an **88% hit rate**, 12 pytest cases, Docker deployment.
-- **Predictive Maintenance ML Pipeline**: 22 derived features from 8 sensor streams, 5 models benchmarked with stratified cross-validation, best picked by F1 under class imbalance. 14 pytest tests, one-command Docker run.
+## Applied AI
 
----
+**[RAG pipeline demo](https://github.com/khasim8055/rag-pipeline-demo)**
+Retrieval augmented question answering built from scratch: sentence aware chunking, TF-IDF embeddings, cosine similarity search and source attribution. 88% hit rate and 0.79 MRR on its evaluation set, 12 pytest cases, Docker deployment, swappable modules so retrieval can move to FAISS and sentence-transformers.
 
-## 🧰 Tech Stack
+**[Predictive maintenance ML pipeline](https://github.com/khasim8055/predictive-ml-pipeline)**
+22 engineered features from 8 sensor streams, 5 models compared with stratified cross validation, best model chosen by F1 because failures are rare. 14 pytest tests and a one command Docker run.
 
-<!-- 👉 EDIT: remove badges you don't use, add ones you do. -->
+**NeuraCare**
+An offline, privacy first tool that drafts German doctor's letters (Arztbriefe) on the practice PC. Encrypted local storage, role based access for admins and doctors, and an audit log of every patient level action for GDPR Article 30.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat&logo=githubactions&logoColor=white)
+**AI tutor at Coschool**
+RAG pipelines behind an AI tutor that reached 1,000+ beta users.
 
----
+## Stack
 
-## 📊 GitHub Stats
+**Languages:** Python, SQL
 
-<!-- These cards auto-update. They already point to the username. -->
+**Machine learning:** PyTorch, scikit-learn, pandas, NumPy
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khasim8055&show_icons=true&hide_border=true" alt="GitHub stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khasim8055&layout=compact&hide_border=true" alt="Top languages" />
-</p>
+**LLMs and agents:** LangChain, LangGraph, RAG, retrieval evaluation
 
----
+**Computer vision:** OpenCV, YOLO, ByteTrack, face recognition, person re-identification
 
-## 🌱 Currently
+**Engineering:** FastAPI, Docker, Git, GitHub Actions, pytest, MongoDB
 
+## Now
 
-- 📚 Learning: 👉 CNN, AI
-- 🗣️ German: A2 and climbing
+- Starting my thesis on LLM audit agents for synthetic health data
+- Building Kiko's owner recognition pipeline
+- Learning German, now at B1
 
----
-
+Reach me through [LinkedIn](https://linkedin.com/in/khasim-bin-saleh) or [khasimsaleh.com](https://khasimsaleh.com).
