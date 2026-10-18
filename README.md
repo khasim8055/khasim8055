@@ -1,7 +1,6 @@
 # Khasim Bin Saleh
 
 AI and ML engineer | Agentic AI | LLM and RAG systems | Computer vision for robots
-M.Sc. Computer Science (Big Data and AI), SRH Berlin
 
 I build AI systems end to end: data pipelines, retrieval, LLM agents, and the perception a robot needs to recognise the person it lives with. Most of my work sits where AI has to be trustworthy, in clinical documentation, health data, and robots around people.
 
